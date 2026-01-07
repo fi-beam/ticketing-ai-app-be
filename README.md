@@ -347,6 +347,21 @@ The AI is configured as a "helpful customer support assistant" focused on:
 - Being professional and empathetic
 - Keeping responses concise but complete
 
+## TypeScript Types & Interfaces
+
+The application includes comprehensive TypeScript interfaces and response DTOs for all API endpoints:
+
+- **20+ interfaces** covering all entities and responses
+- **Full type safety** throughout the codebase
+- **Swagger integration** with all DTOs
+- **Generic pagination types** for reusability
+
+See [TYPES_DOCUMENTATION.md](./TYPES_DOCUMENTATION.md) for complete details on:
+- All interfaces and DTOs
+- Usage examples
+- Type structure for each module
+- Best practices
+
 ## Error Handling
 
 All errors return a consistent format:
@@ -359,6 +374,13 @@ All errors return a consistent format:
   "path": "/api/tickets"
 }
 ```
+
+## Additional Documentation
+
+- **README.md** - Main documentation (this file)
+- **QUICKSTART.md** - 5-minute setup guide
+- **PROJECT_SUMMARY.md** - Project overview and statistics
+- **TYPES_DOCUMENTATION.md** - TypeScript interfaces and DTOs reference
 
 ## License
 

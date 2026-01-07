@@ -13,6 +13,7 @@ import { UpdateTicketDto } from './dto/update-ticket.dto';
 import { AssignTicketDto } from './dto/assign-ticket.dto';
 import { QueryTicketsDto } from './dto/query-tickets.dto';
 import { UserRole } from '../../common/decorators/roles.decorator';
+import { IPaginatedResponse } from './interfaces/ticket.interface';
 
 @Injectable()
 export class TicketsService {
@@ -32,7 +33,7 @@ export class TicketsService {
     return await this.ticketRepository.save(ticket);
   }
 
-  async findAll(queryDto: QueryTicketsDto, user: User) {
+  async findAll(queryDto: QueryTicketsDto, user: User): Promise<IPaginatedResponse<Ticket>> {
     const {
       page = 1,
       limit = 10,

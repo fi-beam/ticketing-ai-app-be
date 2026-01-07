@@ -12,6 +12,7 @@ import { AIResponse, AIResponseStatus } from './entities/ai-response.entity';
 import { Ticket } from '../tickets/entities/ticket.entity';
 import { SuggestResponseDto } from './dto/suggest-response.dto';
 import { ApproveResponseDto } from './dto/approve-response.dto';
+import { IAISuggestion } from './interfaces/ai-response.interface';
 
 @Injectable()
 export class AiService {
@@ -37,7 +38,7 @@ export class AiService {
 
   async suggestResponse(
     suggestDto: SuggestResponseDto,
-  ): Promise<{ suggestion: string; confidence: number; generatedAt: Date }> {
+  ): Promise<IAISuggestion> {
     if (!this.aiEnabled) {
       throw new ServiceUnavailableException('AI service is currently disabled');
     }
